@@ -1,6 +1,6 @@
-# 🚀 Prospector Web IA
+# 🚀 Prospector Web AI
 
-> **Automatiza tu pipeline de ventas outbound.** Encuentra negocios locales sin presencia web, enriquece sus datos con IA, genera demostraciones web personalizadas y contacta automatizado — todo desde un panel centralizado.
+> **Automate your outbound sales pipeline.** Find local businesses without a web presence, enrich their data with AI, generate personalized web demos, and automate outreach — all from one place.
 
 [![Python](https://img.shields.io/badge/Python-3.11+-blue?logo=python&logoColor=white)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.111+-green?logo=fastapi)](https://fastapi.tiangolo.com)
@@ -9,97 +9,99 @@
 [![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-green?logo=supabase)](https://supabase.com)
 [![License](https://img.shields.io/badge/License-MIT-red)]()
 
-## 🎯 El Problema
+## 🎯 The Problem
 
-Los pequeños negocios locales (peluquerías, restaurantes, talleres, etc.) **no tienen presencia web profesional**, lo que significa:
-- Pierden potenciales clientes en internet
-- No aparecen en búsquedas locales
-- No pueden ampliar su negocio eficientemente
+Small local businesses (hair salons, restaurants, repair shops, etc.) **lack a professional web presence**, which means:
 
-Los vendedores de soluciones web enfrentan:
-- **Búsqueda manual** de prospectos (muy lenta)
-- **Recopilación de datos** dispersa y incompleta
-- **Creación de demos** personalizada para cada cliente (muy laboriosa)
-- **Contacto personalizado** a escala (casi imposible)
+- They lose potential online customers
+- They don’t appear in local searches
+- They can’t scale their business efficiently
 
-## ✨ La Solución
+Web solution sales teams face:
 
-**Prospector Web IA** automatiza **todo el pipeline** desde la prospección hasta el contacto:
+- **Manual prospect search** (very slow)
+- **Scattered and incomplete data collection**
+- **Custom demo creation** for each client (very time-consuming)
+- **Personalized outreach at scale** (almost impossible)
 
+## ✨ The Solution
+
+**Prospector Web AI** automates the **entire pipeline** from prospecting to outreach:
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│  🔍 PROSPECTING                                              │
+│  Google Maps → Find 100+ businesses without websites in sec │
+└──────────────────────────────────────────────────────────────┘
+                            ↓
+┌──────────────────────────────────────────────────────────────┐
+│  🤖 AI ENRICHMENT                                            │
+│  Visual analysis + data → Structured prompt for the demo     │
+└───────────────────────────────────────────────���──────────────┘
+                            ↓
+┌──────────────────────────────────────────────────────────────┐
+│  🎨 DEMO GENERATION                                          │
+│  Claude creates personalized HTML via GitHub Models          │
+└──────────────────────────────────────────────────────────────┘
+                            ↓
+┌──────────────────────────────────────────────────────────────┐
+│  📤 DEPLOYMENT                                               │
+│  Upload HTML → Deploy as a public URL in seconds             │
+└──────────────────────────────────────────────────────────────┘
+                            ↓
+┌──────────────────────────────────────────────────────────────┐
+│  📧 AUTOMATED OUTREACH                                       │
+│  AI writes personalized cold email + sends via Resend        │
+└──────────────────────────────────────────────────────────────┘
 ```
-┌──────────────────────────────────────────────────────────────┐
-│  🔍 PROSPECCIÓN                                              │
-│  Google Maps → Encuentra 100+ negocios sin web en segundos  │
-└──────────────────────────────────────────────────────────────┘
-                            ↓
-┌──────────────────────────────────────────────────────────────┐
-│  🤖 ENRIQUECIMIENTO CON IA                                   │
-│  Análisis visual + datos → Prompt estructurado para la demo  │
-└──────────────────────────────────────────────────────────────┘
-                            ↓
-┌──────────────────────────────────────────────────────────────┐
-│  🎨 GENERACIÓN DE DEMO                                       │
-│  Claude crea HTML personalizado vía GitHub Models           │
-└──────────────────────────────────────────────────────────────┘
-                            ↓
-┌──────────────────────────────────────────────────────────────┐
-│  📤 DESPLIEGUE                                               │
-│  Sube HTML → Se despliega como URL pública en segundos      │
-└──────────────────────────────────────────────────────────────┘
-                            ↓
-┌──────────────────────────────────────────────────────────────┐
-│  📧 CONTACTO AUTOMATIZADO                                    │
-│  IA redacta email personalizado + envía con Resend         │
-└──────────────────────────────────────────────────────────────┘
-```
 
-## 🎁 Características Principales
+## 🎁 Key Features
 
-- **🗂️ Panel Centralizado** — Gestiona todos tus prospectos en una sola interfaz
-- **🔄 Flujo Completo** — Desde prospección hasta contacto, sin salir de la app
-- **🤖 Enriquecimiento con IA** — Análisis automático de datos y generación de prompts
-- **📊 Búsqueda Inteligente** — Integración con Google Maps Places API (Nueva versión)
-- **🎨 Demos Personalizadas** — Genera propuestas visuales únicas para cada cliente
-- **📧 Emails Automatizados** — IA redacta contactos fríos personalizados
-- **☁️ Hospedaje en la Nube** — Supabase + PostgreSQL + Storage público
-- **🔐 Seguridad de Datos** — Row Level Security para aislar datos de usuarios
-- **⚡ API REST Moderna** — Endpoints bien documentados para extensiones futuras
-- **📱 Interfaz Responsive** — Funciona perfectamente en desktop y dispositivos móviles
+- **🗂️ Centralized Dashboard** — Manage all your prospects in one interface
+- **🔄 End-to-End Flow** — From prospecting to outreach, without leaving the app
+- **🤖 AI Enrichment** — Automatic data analysis and prompt generation
+- **📊 Smart Search** — Integration with Google Maps Places API (New)
+- **🎨 Personalized Demos** — Generate unique visual proposals for each client
+- **📧 Automated Emails** — AI writes personalized cold outreach
+- **☁️ Cloud Hosting** — Supabase + PostgreSQL + public Storage
+- **🔐 Data Security** — Row Level Security to isolate user data
+- **⚡ Modern REST API** — Well-documented endpoints for future extensions
+- **📱 Responsive Interface** — Works perfectly on desktop and mobile devices
 
-## 🛠️ Arquitectura Técnica
+## 🛠️ Technical Architecture
 
-### Stack Tecnológico
+### Tech Stack
 
-| Capa | Tecnologías |
-|------|------------|
+| Layer | Technologies |
+|------|-------------|
 | **Frontend** | Next.js 14 (App Router), TypeScript, Tailwind CSS, Supabase JS SDK |
 | **Backend** | Python 3.11, FastAPI, Pydantic v2, async/await |
-| **Base de Datos** | Supabase (PostgreSQL 15+, RLS, Storage) |
-| **IA / LLM** | GitHub Models API con Claude (gpt-4o) |
-| **Integraciones** | Google Maps Places API, Resend Email API |
-| **Autenticación** | Supabase Auth (JWT) |
+| **Database** | Supabase (PostgreSQL 15+, RLS, Storage) |
+| **AI / LLM** | GitHub Models API with Claude (gpt-4o) |
+| **Integrations** | Google Maps Places API, Resend Email API |
+| **Authentication** | Supabase Auth (JWT) |
 
-### Diagrama de Arquitectura
+### Architecture Diagram
 
-```
-┌─────────────────────────────────────────────────────────────────┐
-│                    🌐 FRONTEND (Next.js)                        │
-│  ┌──────────────────────────────────────────────────────────┐   │
-│  │ Dashboard | Búsqueda | Prospecto Detail | Envío Emails  │   │
-│  └──────────────────────────────────────────────────────────┘   │
-└─────────────────────────────────────────────────────────────────┘
+```text
+┌──────────────────────────────────────────────────────────────────┐
+│                    🌐 FRONTEND (Next.js)                         │
+│  ┌────────────────────────────────────────────────────────────┐   │
+│  │ Dashboard | Search | Prospect Detail | Email Sending      │   │
+│  └────────────────────────────────────────────────────────────┘   │
+└──────────────────────────────────────────────────────────────────┘
                               ↕
-                      📡 API REST (HTTP/CORS)
+                      📡 REST API (HTTP/CORS)
                               ↕
-┌─────────────────────────────────────────────────────────────────┐
-│                  🔧 BACKEND (FastAPI)                           │
-│  ┌─────────────────────────────────────────────────────────┐    │
-│  │ • Prospecting Service (Google Maps)                    │    │
-│  │ • Enrichment Service (IA, Image Analysis)              │    │
-│  │ • Web Scraper (Datos adicionales)                      │    │
-│  │ • Outreach Service (Email automation)                  │    │
-│  └─────────────────────────────────────────────────────────┘    │
-└─────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────┐
+│                  🔧 BACKEND (FastAPI)                            ��
+│  ┌────────────────────────────────────────────────────────────┐   │
+│  │ • Prospecting Service (Google Maps)                       │   │
+│  │ • Enrichment Service (AI, Image Analysis)                 │   │
+│  │ • Web Scraper (Additional data)                           │   │
+│  │ • Outreach Service (Email automation)                     │   │
+│  └────────────────────────────────────────────────────────────┘   │
+└───────────────���──────────────────────────────────────────────────┘
                               ↕
         ┌─────────────────────┼─────────────────────┐
         ↓                     ↓                     ↓
@@ -107,67 +109,67 @@ Los vendedores de soluciones web enfrentan:
    (PostgreSQL +       (Places API)          (Claude LLM)
     Auth, Storage)
         +               +                       +
-   📤 Resend                                    
+   📤 Resend
    (Email API)
 ```
 
-## 📋 Requisitos Previos
+## 📋 Prerequisites
 
-Antes de comenzar, asegúrate de tener:
+Before starting, make sure you have:
 
-- **Node.js** 20+ ([descargar](https://nodejs.org))
-- **Python** 3.11+ ([descargar](https://python.org))
-- **Git** ([descargar](https://git-scm.com))
-- Una **cuenta de Supabase** (gratuita en [supabase.com](https://supabase.com))
-- Una **Google Maps API Key** con **Places API (New)** habilitado
-- Un **GitHub Personal Access Token** con permiso `models:read` (para GitHub Models)
-- Una **cuenta de Resend** con dominio verificado ([resend.com](https://resend.com))
+- **Node.js** 20+ ([download](https://nodejs.org))
+- **Python** 3.11+ ([download](https://python.org))
+- **Git** ([download](https://git-scm.com))
+- A **Supabase account** (free at [supabase.com](https://supabase.com))
+- A **Google Maps API Key** with **Places API (New)** enabled
+- A **GitHub Personal Access Token** with `models:read` permission (for GitHub Models)
+- A **Resend account** with a verified domain ([resend.com](https://resend.com))
 
-## ⚙️ Instalación y Configuración
+## ⚙️ Installation and Setup
 
-### Paso 1: Clonar el Repositorio
+### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/tu-usuario/prospector-web-ia.git
+git clone https://github.com/your-username/prospector-web-ia.git
 cd prospector-web-ia
 ```
 
-### Paso 2: Configurar Supabase
+### Step 2: Configure Supabase
 
-1. **Crea un nuevo proyecto** en [supabase.com](https://supabase.com)
-2. **Ejecuta el schema:** Ve a SQL Editor y copia el contenido de `supabase/schema.sql`
-3. **Crea el bucket de Storage:**
-   - Nombre: `demos`
-   - Acceso: **Público**
-4. **Crea un usuario de prueba** en Authentication → Users
-5. **Copia tus claves API:**
-   - Ve a Settings → API
-   - Copia: URL del proyecto, `anon` key, `service_role` key
+1. **Create a new project** at [supabase.com](https://supabase.com)
+2. **Run the schema:** Go to SQL Editor and paste `supabase/schema.sql`
+3. **Create the Storage bucket:**
+   - Name: `demos`
+   - Access: **Public**
+4. **Create a test user** in Authentication → Users
+5. **Copy your API keys:**
+   - Go to Settings → API
+   - Copy: project URL, `anon` key, `service_role` key
 
-### Paso 3: Obtener las API Keys Externas
+### Step 3: Get External API Keys
 
 **Google Maps API Key:**
-- Ve a [Google Cloud Console](https://console.cloud.google.com/)
-- Habilita **Places API (New)** ⚠️ (no la legacy "Places API")
-- Crea una API Key en Credenciales
+- Go to [Google Cloud Console](https://console.cloud.google.com/)
+- Enable **Places API (New)** ⚠️ (not legacy "Places API")
+- Create an API key under Credentials
 
 **GitHub Personal Access Token:**
-- Ve a [github.com/settings/tokens](https://github.com/settings/tokens)
-- Crea un nuevo token clásico con permiso `models:read`
+- Go to [github.com/settings/tokens](https://github.com/settings/tokens)
+- Create a new classic token with `models:read` permission
 
 **Resend API Key:**
-- Ve a [resend.com](https://resend.com)
-- Crea una API Key
-- Verifica un dominio para enviar emails
+- Go to [resend.com](https://resend.com)
+- Create an API key
+- Verify a domain for sending emails
 
-### Paso 4: Configurar Variables de Entorno — Backend
+### Step 4: Configure Environment Variables — Backend
 
 ```bash
 cd backend
 cp .env.example .env
 ```
 
-Edita `.env` con tus valores reales:
+Edit `.env` with real values:
 
 ```env
 # Supabase
@@ -178,26 +180,26 @@ SUPABASE_SERVICE_KEY=your_service_role_key_here
 # Google Maps
 GOOGLE_MAPS_API_KEY=your_google_maps_key_here
 
-# GitHub Models (para IA)
+# GitHub Models (AI)
 GITHUB_TOKEN=your_github_token_here
 GITHUB_MODEL=gpt-4o
 
 # Resend (Email)
 RESEND_API_KEY=your_resend_key_here
-FROM_EMAIL=noreply@tu-dominio.com
+FROM_EMAIL=noreply@your-domain.com
 
 # CORS
-CORS_ORIGINS=http://localhost:3000,https://tu-dominio.com
+CORS_ORIGINS=http://localhost:3000,https://your-domain.com
 ```
 
-### Paso 5: Configurar Variables de Entorno — Frontend
+### Step 5: Configure Environment Variables — Frontend
 
 ```bash
 cd ../frontend
 cp .env.local.example .env.local
 ```
 
-Edita `.env.local`:
+Edit `.env.local`:
 
 ```env
 NEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co
@@ -205,7 +207,7 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your_anon_key_here
 NEXT_PUBLIC_API_URL=http://localhost:8000
 ```
 
-### Paso 6: Instalar Dependencias
+### Step 6: Install Dependencies
 
 **Backend:**
 
@@ -229,15 +231,15 @@ cd frontend
 npm install
 ```
 
-## 🚀 Ejecutar en Desarrollo
+## 🚀 Run in Development
 
-Abre **dos terminales** y ejecuta:
+Open **two terminals** and run:
 
 **Terminal 1 — Backend (http://localhost:8000):**
 
 ```bash
 cd backend
-# Activa el entorno virtual si aún no está activo
+# Activate virtual environment if needed
 # Windows: venv\Scripts\activate
 # macOS/Linux: source venv/bin/activate
 
@@ -251,295 +253,295 @@ cd frontend
 npm run dev
 ```
 
-Abre tu navegador en [http://localhost:3000](http://localhost:3000).
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## 📖 Guía de Uso Rápida
+## 📖 Quick Usage Guide
 
-### 1. **Inicia Sesión**
-Usa las credenciales que creaste en Supabase Auth
+### 1. **Sign In**
+Use the credentials you created in Supabase Auth.
 
-### 2. **Prospección**
-- Introduce un tipo de negocio (ej: "Restaurantes italianos")
-- Introduce una ciudad (ej: "Barcelona, España")
-- Pulsa "Iniciar Prospección"
-- El sistema buscará negocios locales sin web profesional
+### 2. **Prospecting**
+- Enter a business type (e.g., "Italian restaurants")
+- Enter a city (e.g., "Barcelona, Spain")
+- Click "Start Prospecting"
+- The system will find local businesses without a professional website
 
-### 3. **Ver Detalles del Prospecto**
-- Haz clic en un prospecto de la tabla
-- Verás sus datos de Google Maps, fotos, análisis visual, etc.
+### 3. **View Prospect Details**
+- Click on a prospect in the table
+- You will see Google Maps data, photos, visual analysis, etc.
 
-### 4. **Generar Prompt con IA**
-- En la página del prospecto, pulsa "Generar Prompt con IA"
-- El sistema analizará la empresa y creará un prompt detallado para la demo
-- Este prompt está listo para copiar-pegar en Claude
+### 4. **Generate AI Prompt**
+- On the prospect page, click "Generate AI Prompt"
+- The system analyzes the business and creates a detailed demo prompt
+- This prompt is ready to copy-paste into Claude
 
-### 5. **Crear la Demo**
-- Copia el prompt generado
-- Pégalo en [Claude.ai](https://claude.ai) o en VS Code con Claude Extension
-- Claude generará el código HTML personalizado
-- Guarda el archivo como `.html`
+### 5. **Create the Demo**
+- Copy the generated prompt
+- Paste it into [Claude.ai](https://claude.ai) or VS Code with Claude Extension
+- Claude will generate personalized HTML code
+- Save the file as `.html`
 
-### 6. **Subir Demo a la Nube**
-- Desde la página del prospecto, pulsa "Subir HTML"
-- Selecciona el archivo generado
-- Se desplegará automáticamente como URL pública en Supabase Storage
+### 6. **Upload Demo to the Cloud**
+- From the prospect page, click "Upload HTML"
+- Select the generated file
+- It will be automatically deployed as a public URL in Supabase Storage
 
-### 7. **Enviar Email de Presentación**
-- Pulsa "Enviar Email de Presentación"
-- La IA redactará un email personalizado con el link a la demo
-- Se enviará automáticamente vía Resend
+### 7. **Send Presentation Email**
+- Click "Send Presentation Email"
+- AI will write a personalized email with the demo link
+- It will be sent automatically via Resend
 
-## 📊 Estructura del Proyecto
+## 📊 Project Structure
 
-```
+```text
 prospector-web-ia/
-├── backend/                      # API REST (FastAPI)
-│   ├── main.py                   # Punto de entrada
-│   ├── requirements.txt           # Dependencias Python
+├── backend/                      # REST API (FastAPI)
+│   ├── main.py                   # Entry point
+│   ├── requirements.txt          # Python dependencies
 │   └── app/
 │       ├── api/
-│       │   └── prospects.py       # Endpoints principales
+│       │   └── prospects.py      # Main endpoints
 │       ├── core/
 │       │   ├── prospecting_service.py      # Google Maps
-│       │   ├── enrichment_service.py       # Análisis con IA
-│       │   ├── image_analyzer.py           # Análisis de fotos
-│       │   ├── outreach_service.py         # Emails automatizados
+│       │   ├── enrichment_service.py       # AI analysis
+│       │   ├── image_analyzer.py           # Photo analysis
+│       │   ├── outreach_service.py         # Automated emails
 │       │   └── web_scraper_advanced.py     # Web scraping
 │       ├── models/
-│       │   └── prospect.py        # Modelos Pydantic
-│       ├── config.py              # Configuración
-│       └── dependencies.py         # Inyección de dependencias
+│       │   └── prospect.py       # Pydantic models
+│       ├── config.py             # Configuration
+│       └── dependencies.py       # Dependency injection
 │
-├── frontend/                     # Interfaz (Next.js)
-│   ├── package.json              # Dependencias Node
-│   ├── tailwind.config.ts         # Configuración de estilos
-│   ├── tsconfig.json              # Configuración de TypeScript
+├── frontend/                     # UI (Next.js)
+│   ├── package.json              # Node dependencies
+│   ├── tailwind.config.ts        # Style configuration
+│   ├── tsconfig.json             # TypeScript configuration
 │   └── src/
 │       ├── app/
-│       │   ├── page.tsx           # Home
-│       │   ├── layout.tsx         # Layout global
-│       │   ├── dashboard/         # Panel de prospectos
-│       │   └── login/             # Autenticación
+│       │   ├── page.tsx          # Home
+│       │   ├── layout.tsx        # Global layout
+│       │   ├── dashboard/        # Prospect dashboard
+│       │   └── login/            # Authentication
 │       ├── lib/
-│       │   ├── api-client.ts      # Cliente HTTP
-│       │   └── supabase/          # Cliente Supabase
+│       │   ├── api-client.ts     # HTTP client
+│       │   └── supabase/         # Supabase client
 │       └── types/
-│           └── prospect.ts        # Tipos TypeScript
+│           └── prospect.ts       # TypeScript types
 │
 ├── supabase/
-│   └── schema.sql                 # Schema de base de datos
+│   └── schema.sql                # Database schema
 │
-└── README.md                      # Este archivo
+└── README.md                     # This file
 ```
 
 ## 🔗 API Endpoints
 
 ### Health Check
-```
+```http
 GET /health
 ```
-Verifica si el backend está funcionando.
+Checks whether the backend is running.
 
-### Prospección
-```
+### Prospecting
+```http
 POST /api/v1/prospecting/start
 Authorization: Bearer <jwt_token>
 
 Body:
 {
-  "business_type": "Restaurantes",
-  "city": "Madrid, España"
+  "business_type": "Restaurants",
+  "city": "Madrid, Spain"
 }
 ```
 
-### Prospectos
-```
+### Prospects
+```http
 GET /api/v1/prospects
 Authorization: Bearer <jwt_token>
 ```
 
-```
+```http
 GET /api/v1/prospects/{id}
 Authorization: Bearer <jwt_token>
 ```
 
-```
+```http
 DELETE /api/v1/prospects/{id}
 Authorization: Bearer <jwt_token>
 ```
 
-### Enriquecimiento
-```
+### Enrichment
+```http
 POST /api/v1/prospects/{id}/generate-prompt
 Authorization: Bearer <jwt_token>
 ```
 
-### Demo HTML
-```
+### HTML Demo
+```http
 POST /api/v1/prospects/{id}/upload-html
 Authorization: Bearer <jwt_token>
 Content-Type: multipart/form-data
 
 Form:
-- demo_html: <archivo .html>
+- demo_html: <.html file>
 ```
 
-### Contacto
-```
+### Outreach
+```http
 POST /api/v1/prospects/{id}/send-email
 Authorization: Bearer <jwt_token>
 ```
 
-## 📊 Estados del Prospecto
+## 📊 Prospect Statuses
 
-El sistema gestiona el ciclo de vida de cada prospecto a través de estados:
+The system manages each prospect’s lifecycle through statuses:
 
-| Estado | Descripción | Acciones Disponibles |
-|--------|-------------|---------------------|
-| `new` | Recién encontrado, sin procesar | Generar Prompt |
-| `enriching` | IA analizando datos del negocio | — (en curso) |
-| `prompt_generated` | Prompt de demo listo | Subir HTML |
-| `demo_uploaded` | Demo desplegada y accesible | Enviar Email |
-| `contacted` | Email de presentación enviado | Ver historial |
-| `error` | Error en el proceso (ver mensaje) | Reintentar |
+| Status | Description | Available Actions |
+|--------|-------------|-------------------|
+| `new` | Newly found, unprocessed | Generate Prompt |
+| `enriching` | AI analyzing business data | — (in progress) |
+| `prompt_generated` | Demo prompt ready | Upload HTML |
+| `demo_uploaded` | Demo deployed and accessible | Send Email |
+| `contacted` | Presentation email sent | View history |
+| `error` | Error in process (see message) | Retry |
 
-## 🔐 Seguridad y Privacidad
+## 🔐 Security and Privacy
 
-- **Row Level Security (RLS):** Cada usuario solo ve sus propios prospectos en PostgreSQL
-- **JWT Tokens:** Autenticación segura con Supabase Auth
-- **Validación de Entrada:** Pydantic v2 valida todos los datos del API
-- **CORS Configurado:** Solo orígenes permitidos pueden acceder al backend
-- **Secrets Seguros:** Variables de entorno sensibles nunca se exponene en código
+- **Row Level Security (RLS):** Each user only sees their own prospects in PostgreSQL
+- **JWT Tokens:** Secure authentication with Supabase Auth
+- **Input Validation:** Pydantic v2 validates all API data
+- **Configured CORS:** Only allowed origins can access the backend
+- **Secure Secrets:** Sensitive environment variables are never exposed in code
 
-## 🛠️ Desarrollo
+## 🛠️ Development
 
-### Estructura del Backend
+### Backend Structure
 
-El backend sigue una arquitectura **modular y escalable**:
+The backend follows a **modular and scalable** architecture:
 
-```
+```text
 app/
-├── api/              # Routers y endpoints
-├── core/             # Servicios principales
-├── models/           # Modelos Pydantic
-├── config.py         # Configuración centralizada
-└── dependencies.py   # Inyección de dependencias (DI)
+├── api/              # Routers and endpoints
+├── core/             # Main services
+├── models/           # Pydantic models
+├── config.py         # Centralized configuration
+└── dependencies.py   # Dependency injection (DI)
 ```
 
-**Servicios principales:**
+**Main services:**
 
-- **ProspectingService:** Integración con Google Maps Places API
-- **EnrichmentService:** Análisis de datos con IA (Claude vía GitHub Models)
-- **ImageAnalyzer:** Análisis visual de fotos del negocio
-- **OutreachService:** Redacción y envío de emails con IA
-- **WebScraperAdvanced:** Extracción de datos adicionales de websites
+- **ProspectingService:** Integration with Google Maps Places API
+- **EnrichmentService:** AI data analysis (Claude via GitHub Models)
+- **ImageAnalyzer:** Visual analysis of business photos
+- **OutreachService:** AI email writing and sending
+- **WebScraperAdvanced:** Extraction of additional website data
 
-### Estructura del Frontend
+### Frontend Structure
 
-El frontend usa **Next.js App Router** con estructura moderna:
+The frontend uses **Next.js App Router** with a modern structure:
 
-```
+```text
 src/
 ├── app/              # Next.js App Router
 │   ├── page.tsx      # Home
-│   ├── layout.tsx    # Layout global
-│   ├── dashboard/    # Panel de control
-│   ├── login/        # Autenticación
-│   └── prospects/    # Detalle de prospectos
-├── lib/              # Utilidades y clientes
-│   ├── api-client.ts # Cliente HTTP (axios-like)
-│   └── supabase/     # Cliente Supabase
-└── types/            # Tipos TypeScript
+│   ├── layout.tsx    # Global layout
+│   ├── dashboard/    # Dashboard
+│   ├── login/        # Authentication
+│   └── prospects/    # Prospect details
+├── lib/              # Utilities and clients
+│   ├── api-client.ts # HTTP client (axios-like)
+│   └── supabase/     # Supabase client
+└── types/            # TypeScript types
 ```
 
-**Componentes principales:**
+**Main components:**
 
-- **ProspectingForm:** Búsqueda de nuevos negocios
-- **ProspectsTable:** Tabla interactiva con prospectos
-- **ProspectDetailView:** Vista detallada de un prospecto
-- **DashboardClient:** Panel principal interactivo
+- **ProspectingForm:** Search for new businesses
+- **ProspectsTable:** Interactive prospects table
+- **ProspectDetailView:** Detailed prospect view
+- **DashboardClient:** Main interactive dashboard
 
-## 🐛 Solución de Problemas
+## 🐛 Troubleshooting
 
-### El frontend no se conecta al backend
+### Frontend cannot connect to backend
 
-```
+```text
 Error: Failed to fetch from /api/...
 ```
 
-**Solución:**
-- Verifica que el backend esté corriendo en `http://localhost:8000`
-- Revisa que `NEXT_PUBLIC_API_URL` en `.env.local` apunte a la URL correcta
-- Comprueba que CORS esté configurado correctamente en `backend/app/config.py`
+**Solution:**
+- Verify backend is running at `http://localhost:8000`
+- Check `NEXT_PUBLIC_API_URL` in `.env.local` points to the correct URL
+- Ensure CORS is configured correctly in `backend/app/config.py`
 
 ### "Missing required environment variables"
 
-```
+```text
 RuntimeError: Missing required environment variables: GOOGLE_MAPS_API_KEY, ...
 ```
 
-**Solución:**
-- Revisa que todas las variables en `.env` (backend) estén presentes y sin espacios
-- Verifica que las claves no contengan comillas extra
-- Reinicia el backend después de cambiar `.env`
+**Solution:**
+- Verify all variables in backend `.env` are present and have no extra spaces
+- Make sure keys do not contain extra quotes
+- Restart backend after changing `.env`
 
-### Google Maps retorna 0 resultados
+### Google Maps returns 0 results
 
-**Verificaciones:**
-- ¿Habilitaste **Places API (New)** en Google Cloud Console?
-- ¿Tu API Key tiene restricciones de API? (debe incluir Places API (New))
-- ¿Escribiste correctamente la ciudad? (ej: "Madrid, España")
-- ¿El tipo de negocio existe en esa zona?
+**Checks:**
+- Did you enable **Places API (New)** in Google Cloud Console?
+- Does your API key allow Places API (New)?
+- Did you type the city correctly? (e.g., "Madrid, Spain")
+- Does that business type exist in that area?
 
-### Los emails no se envían
+### Emails are not being sent
 
-**Verificaciones:**
-- ¿Creaste una API Key en Resend?
-- ¿Verificaste un dominio en Resend?
-- ¿`FROM_EMAIL` coincide con un dominio verificado?
-- ¿El token de GitHub Models es válido?
+**Checks:**
+- Did you create a Resend API key?
+- Did you verify a domain in Resend?
+- Does `FROM_EMAIL` match a verified domain?
+- Is your GitHub Models token valid?
 
-### Error de "unauthorized" en Supabase
+### Supabase "unauthorized" error
 
-**Solución:**
-- Inicia sesión primero en el login page
-- Verifica que el token JWT se guarde correctamente
-- Limpia cookies y localStorage si cambias claves de Supabase
+**Solution:**
+- Sign in first on the login page
+- Verify JWT token is stored correctly
+- Clear cookies and localStorage if you changed Supabase keys
 
 ## 🚀 Deployment
 
 ### Deploying Frontend (Vercel)
 
 ```bash
-# Conecta tu repositorio a Vercel
-# Agrega variables de entorno en Vercel:
+# Connect your repository to Vercel
+# Add environment variables in Vercel:
 # - NEXT_PUBLIC_SUPABASE_URL
 # - NEXT_PUBLIC_SUPABASE_ANON_KEY
-# - NEXT_PUBLIC_API_URL (URL del backend)
+# - NEXT_PUBLIC_API_URL (backend URL)
 
-# Vercel automáticamente deploy en cada push
+# Vercel automatically deploys on each push
 ```
 
 ### Deploying Backend (Railway/Render)
 
 ```bash
-# Opción 1: Railway (recomendado)
-# - Conecta tu repo en railway.app
-# - Agrega variables de entorno
-# - Deploy automático
+# Option 1: Railway (recommended)
+# - Connect your repo on railway.app
+# - Add environment variables
+# - Automatic deploy
 
-# Opción 2: Render
+# Option 2: Render
 # - Deploy via render.com
-# - Especifica comando: uvicorn main:app --host 0.0.0.0 --port $PORT
+# - Specify command: uvicorn main:app --host 0.0.0.0 --port $PORT
 ```
 
-### Base de datos (Supabase)
+### Database (Supabase)
 
-Supabase gestiona la base de datos automáticamente. Solo necesitas:
-- Verificar que el schema de `supabase/schema.sql` esté ejecutado
-- Configurar los permisos de Storage para el bucket `demos`
+Supabase manages the database automatically. You only need to:
+- Ensure the `supabase/schema.sql` schema is executed
+- Configure Storage permissions for the `demos` bucket
 
-## 📚 Recursos Útiles
+## 📚 Useful Resources
 
 - [FastAPI Documentation](https://fastapi.tiangolo.com/)
 - [Next.js Documentation](https://nextjs.org/docs)
@@ -548,71 +550,71 @@ Supabase gestiona la base de datos automáticamente. Solo necesitas:
 - [GitHub Models](https://github.blog/ai-and-ml/github-models/)
 - [Resend Email API](https://resend.com/docs)
 
-## 📈 Roadmap Futuro
+## 📈 Future Roadmap
 
-- [ ] Soporte para múltiples idiomas
-- [ ] Panel de análisis y métricas (conversion rates, etc.)
-- [ ] Integración con CRM (Salesforce, HubSpot)
-- [ ] Webhooks para automatizaciones externas
-- [ ] Soporte para videos en las demos
-- [ ] A/B testing de diferentes versiones de emails
-- [ ] Sistema de templates para diferentes industrias
-- [ ] Integración con SMS adicional (Twilio)
-- [ ] Desktop app con Electron
-- [ ] API pública para terceros
+- [ ] Multi-language support
+- [ ] Analytics and metrics dashboard (conversion rates, etc.)
+- [ ] CRM integrations (Salesforce, HubSpot)
+- [ ] Webhooks for external automations
+- [ ] Video support in demos
+- [ ] A/B testing for different email versions
+- [ ] Template system for different industries
+- [ ] Additional SMS integration (Twilio)
+- [ ] Desktop app with Electron
+- [ ] Public API for third parties
 
-## 💡 Puntos Técnicos Destacables
+## 💡 Notable Technical Highlights
 
-### 🔄 Async/Await en Backend
-El backend usa **programación asíncrona** con FastAPI para manejar múltiples solicitudes simultáneamente sin bloqueos.
+### 🔄 Async/Await in Backend
+The backend uses **asynchronous programming** with FastAPI to handle multiple requests concurrently without blocking.
 
-### 🎯 Validación con Pydantic v2
-Todos los datos se validan automáticamente contra esquemas Pydantic con mensajes de error claros.
+### 🎯 Validation with Pydantic v2
+All data is automatically validated against Pydantic schemas with clear error messages.
 
-### 🗄️ PostgreSQL con Row Level Security
-Cada usuario tiene acceso aislado a sus datos directamente en la BD, sin lógica de aplicación.
+### 🗄️ PostgreSQL with Row Level Security
+Each user has isolated access to their data directly in the DB, without app-level access logic.
 
-### 🤖 Uso de LLMs sin costos
-Integración con **GitHub Models** (gratis para usuarios de GitHub) usando Claude GPT-4o.
+### 🤖 Using LLMs with no additional cost
+Integration with **GitHub Models** (free for GitHub users) using Claude GPT-4o.
 
-### 🖼️ Análisis de Imágenes
-Procesamiento de fotos del negocio con Pillow para análisis visual automático.
+### 🖼️ Image Analysis
+Business photo processing with Pillow for automatic visual analysis.
 
-### ⚡ Frontend Moderno
-Next.js 14 con App Router, TypeScript, Tailwind CSS y SSR para mejor UX y SEO.
+### ⚡ Modern Frontend
+Next.js 14 with App Router, TypeScript, Tailwind CSS, and SSR for better UX and SEO.
 
-## 📝 Licencia
+## 📝 License
 
-Este proyecto está bajo licencia **MIT**. Eres libre de usarlo, modificarlo y distribuirlo.
+This project is licensed under the **MIT License**. You are free to use, modify, and distribute it.
 
-## 👤 Autor
+## 👤 Author
 
-**Mateo** — Desarrollador Full Stack
+**Mateo** — Full Stack Developer
 
-- GitHub: [@mateo-tu-usuario](https://github.com)
+- GitHub: [@mateo-your-username](https://github.com)
 - LinkedIn: [Mateo](https://linkedin.com)
 - Email: contacto@mateo.dev
 
-## 🤝 Contribuciones
+## 🤝 Contributions
 
-¡Las contribuciones son bienvenidas! Si encontraste un bug o tienes una idea:
+Contributions are welcome! If you found a bug or have an idea:
 
-1. **Fork** el repositorio
-2. **Crea una rama** para tu feature (`git checkout -b feature/AmazingFeature`)
-3. **Commit** tus cambios (`git commit -m 'Add some AmazingFeature'`)
-4. **Push** a la rama (`git push origin feature/AmazingFeature`)
-5. **Abre un Pull Request**
+1. **Fork** the repository
+2. **Create a branch** for your feature (`git checkout -b feature/AmazingFeature`)
+3. **Commit** your changes (`git commit -m 'Add some AmazingFeature'`)
+4. **Push** to the branch (`git push origin feature/AmazingFeature`)
+5. **Open a Pull Request**
 
-## ⭐ Si te fue útil...
+## ⭐ If this was useful...
 
-Si este proyecto te ayudó, considéra darle una ⭐ en GitHub. ¡Significa mucho!
+If this project helped you, consider giving it a ⭐ on GitHub. It means a lot!
 
 ---
 
 <div align="center">
 
-**Construido con ❤️ para automatizar tu pipeline de ventas**
+**Built with ❤️ to automate your sales pipeline**
 
-[⬆ Volver arriba](#-prospector-web-ia)
+[⬆ Back to top](#-prospector-web-ai)
 
 </div>
